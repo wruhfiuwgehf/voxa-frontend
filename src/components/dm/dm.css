@@ -1,0 +1,38 @@
+.dm-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.dm-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.msg {
+  background: #2a2a3a;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  max-width: 60%;
+}
+
+.msg.own {
+  background: linear-gradient(135deg, #7c3aed, #facc15);
+  margin-left: auto;
+  color: black;
+}
+
+.dm-input {
+  padding: 12px;
+}
+
+.dm-input input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  background: #1e1e2e;
+  color: white;
+  border: none;
+}

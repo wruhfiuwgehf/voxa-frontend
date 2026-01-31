@@ -1,0 +1,100 @@
+/* ===============================
+   Side Panel (Friends / Groups)
+================================ */
+.sidepanel {
+  width: 260px;
+  background: #131625;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid rgba(255,255,255,0.05);
+}
+
+.tabs {
+  display: flex;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 14px;
+  background: none;
+  border: none;
+  color: #9aa0c3;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.tabs button:hover {
+  color: white;
+}
+
+.tabs button.active {
+  color: white;
+  border-bottom: 2px solid #f5c26b;
+}
+
+.panel-content {
+  flex: 1;
+  padding: 14px;
+  overflow-y: auto;
+}
+
+.placeholder {
+  font-size: 13px;
+  opacity: 0.65;
+  line-height: 1.6;
+}
+
+/* ===============================
+   Friend Requests
+================================ */
+.friend-request {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  background: #1b1f38;
+  margin-bottom: 8px;
+  transition: background 0.2s ease;
+}
+
+.friend-request:hover {
+  background: #22265a;
+}
+
+.friend-request span {
+  font-size: 14px;
+}
+
+.friend-request button {
+  margin-left: 6px;
+  border: none;
+  background: #2c3160;
+  color: white;
+  border-radius: 8px;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.friend-request button:hover {
+  background: #3b4090;
+  box-shadow: 0 0 10px rgba(138, 124, 255, 0.4);
+}
+
+
+.friend-item {
+  width: 100%;
+  padding: 10px 12px;
+  background: #0f1733;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.friend-item:hover {
+  background: #6b5cff;
+}

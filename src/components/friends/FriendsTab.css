@@ -1,0 +1,47 @@
+.friends-tab {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  gap: 6px;
+}
+
+.friend-item {
+  background: #240252;
+  color: white;
+    padding: 10px 12px;
+
+  cursor: pointer;
+    border-radius: 8px;
+
+  transition: background 0.15s ease;
+}
+
+.friend-item:hover {
+  background: #560d9e;
+  color: white;
+}
+
+
+.friend-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #5865f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+}
+
+.friend-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.empty-friends {
+  padding: 20px;
+  color: #000000;
+  text-align: center;
+}

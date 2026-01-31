@@ -1,0 +1,27 @@
+.dashboard {
+  height: 100vh;
+  display: flex;
+  background: #060b1a;
+}
+
+/* LEFT SERVER BAR */
+.server-bar {
+  width: 68px;
+}
+
+/* SIDE PANEL */
+
+.sidepanel {
+  width: 280px; /* 👈 was probably too big */
+} 
+
+/* MAIN CONTENT AREA */
+
+/* MAIN CONTENT AREA */
+
+.main-panel {
+  flex: 1;
+  width: 500px; /* 🔥 REQUIRED FOR FLEX */
+  display: flex;
+  flex-direction: column; /* optional */
+} /* <-- THIS CLOSING BRACE IS REQUIRED */

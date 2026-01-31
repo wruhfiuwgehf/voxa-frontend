@@ -1,0 +1,107 @@
+/* ===============================
+   Server Bar (far left)
+================================ */
+.serverbar {
+  width: 72px;
+  background: #0f111a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 0;
+  gap: 14px;
+  border-right: 1px solid rgba(255,255,255,0.05);
+}
+
+.server-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f5c26b, #f0a500);
+  color: #111;
+  font-weight: 900;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.server-plus {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  border: none;
+  background: #1e2235;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.server-plus:hover {
+  background: #2a2f4a;
+  box-shadow: 0 0 14px rgba(245, 194, 107, 0.35);
+}
+
+/* ===============================
+   Modal
+================================ */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: #14172a;
+  border-radius: 16px;
+  padding: 22px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+.modal h2 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.modal button {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #1f2440;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.modal button:hover {
+  background: #2c3160;
+  box-shadow: 0 0 12px rgba(138, 124, 255, 0.35);
+}
+
+.modal input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #0f1222;
+  color: white;
+  font-size: 14px;
+}
+
+.modal input::placeholder {
+  color: #7b82a8;
+}
+
+.status-text {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-top: 4px;
+}

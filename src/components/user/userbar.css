@@ -1,0 +1,26 @@
+/* ===============================
+   src/components/userbar.css
+================================ */
+.userbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: #0e1020;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.status {
+  width: 10px;
+  height: 10px;
+  background: #4ade80;
+  border-radius: 50%;
+}
+
+.username {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

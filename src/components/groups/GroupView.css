@@ -1,0 +1,78 @@
+.group-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* HEADER */
+.group-header {
+  padding: 14px 18px;
+  border-bottom: 1px solid #1c2450;
+  color: white;
+  font-weight: 600;
+}
+
+/* MESSAGES */
+.group-messages {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+}
+
+.group-message {
+  max-width: 65%;
+  background: #1c2450;
+  padding: 10px 14px;
+  border-radius: 14px;
+  color: white;
+  align-self: flex-start;
+}
+
+.group-message.own {
+  background: #6b5cff;
+  align-self: flex-end;
+  text-align: right;
+}
+
+.group-username {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.group-text {
+  font-size: 15px;
+}
+
+.group-timestamp {
+  font-size: 11px;
+  color: #9aa3c7;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+/* INPUT */
+.group-input {
+  display: flex;
+  padding: 14px;
+  gap: 10px;
+  background: #060b1a;
+  border-top: 1px solid #1f2545;
+}
+
+.group-input input {
+  flex: 1;
+}
+
+.group-input button {
+  background: #6b5cff;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
